@@ -1,0 +1,24 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  justify-content: center;
+  gap: 5px;
+  margin: 20px;
+}
+
+.tile {
+  width: 80px;
+  height: 80px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
